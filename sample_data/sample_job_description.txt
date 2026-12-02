@@ -1,0 +1,26 @@
+Data Analyst (Fresher) — Job Description
+
+We are looking for a Data Analyst to join our analytics team. You will turn
+raw data into clear dashboards and reports that help the business decide.
+
+Responsibilities:
+- Analyse sales and customer data using SQL and Microsoft Excel
+- Build and maintain dashboards in Power BI and Tableau
+- Clean and prepare data (data cleaning, data wrangling) from multiple sources
+- Create pivot tables, charts and weekly reports for stakeholders
+- Support A/B testing and basic statistical analysis
+- Document findings and present insights to the team
+
+Requirements:
+- Bachelor's degree in Computer Science, Statistics or a related field
+- Strong SQL skills and hands-on experience with Microsoft Excel
+- Experience with Power BI, Tableau or Looker Studio
+- Working knowledge of Python, including Pandas and NumPy
+- Good understanding of data visualisation and dashboard design
+- Strong communication skills and attention to detail
+- Familiarity with ETL concepts and data analysis workflows
+
+Nice to have:
+- Knowledge of DAX and Power Query
+- Exposure to Google Sheets and stakeholder management
+- Basic statistics, regression or forecasting experience
